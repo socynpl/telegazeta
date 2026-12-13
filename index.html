@@ -85,7 +85,7 @@ const FAST={TG1:[['Kraj',110],['Pogoda',160],['Sport',200],['Program',300]],
   TG2:[['Indeks',100],['Pogoda',160],['Sport',200],['Program',300]],
   PSAT:[['Indeks',100],['Wiadom.',102],['Sport',200],['Program',300]]};
 const $=id=>document.getElementById(id);
-const st={ch:CH[0],page:100,sub:1,subs:1,status:{},token:0};
+const st={ch:CH[0],page:0,sub:1,subs:1,status:{},token:0};
 const cacheBust=()=>Math.floor(Date.now()/120000);
 const pad4=n=>String(n).padStart(4,'0');
 const hund=p=>Math.floor(p/100)*100;
